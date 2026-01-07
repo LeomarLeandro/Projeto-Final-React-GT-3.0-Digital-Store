@@ -1,73 +1,110 @@
-# React + TypeScript + Vite
+# 🛍️ Digital Store – Projeto Front-end
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma aplicação **Front-end de e-commerce** desenvolvida com **React + TypeScript**, como parte de um desafio de um curso, seguindo fielmente o **design do Figma** e os **requisitos mínimos da documentação do Digital Store**.
 
-Currently, two official plugins are available:
+O objetivo foi construir uma aplicação moderna, responsiva e bem estruturada, simulando um cenário real de loja virtual.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🔗 Demo
+👉 **Link do projeto em produção:**  
+_([https://projeto-final-react-gt-3-0-digital.vercel.app/])_
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🎨 Design
+- Layout baseado no Figma oficial do projeto **DRIP STORE – Digital College**
+- Fidelidade visual ao design (cores, espaçamentos, tipografia)
+- Totalmente **responsivo (desktop e mobile)**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Funcionalidades
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 🏠 Home
+- Hero/banner principal com destaque de ofertas
+- Seção de coleções em destaque
+- Categorias em destaque
+- Listagem de produtos em alta
+- Banner promocional
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 📦 Listagem de Produtos
+- Grid de produtos
+- Ordenação por **menor** e **maior preço**
+- Campo de busca (via query string)
+- Filtros (visual + drawer no mobile)
+- Layout responsivo com sidebar (desktop) e menu lateral (mobile)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 🔍 Detalhe do Produto
+- Navegação dinâmica por `id`
+- Galeria de imagens com miniaturas
+- Informações do produto (nome, referência, avaliação, preço)
+- Seleção de tamanho e cor
+- Produtos recomendados
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 📱 Navegação
+- Header fixo (sticky) em todas as páginas
+- Menu hambúrguer no mobile
+- Drawer lateral para menu e filtros
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 🧠 Conceitos e Boas Práticas
+- Componentização e reaproveitamento de componentes
+- Fonte única de dados (`PRODUCTS`)
+- Rotas dinâmicas com React Router
+- Tipagem com TypeScript
+- Organização de pastas escalável
+- Estados controlados com React Hooks
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+- **React**
+- **TypeScript**
+- **Vite**
+- **React Router DOM**
+- **Tailwind CSS**
+
+---
+
+## 📂 Estrutura de Pastas (resumo)
+```txt
+src/
+├── assets/
+├── components/
+│   ├── common/
+│   ├── home/
+│   ├── layout/
+│   ├── product/
+│   └── products/
+├── data/
+├── layouts/
+├── pages/
+├── routes/
+├── types/
+````
+
+## ▶️ Como Rodar o Projeto Localmente
+### Pré-requisitos: 
+Node.js (versão 18 ou superior)
+npm ou yarn
+
+### Passos:
+Clone o repositório
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+### Acesse a pasta:
+cd digital-store
+
+### Instale as dependências:
+npm install
+
+### Rode o projeto:
+npm run dev
+
+### O projeto estará disponível em:
+
+http://localhost:5173
+
+
